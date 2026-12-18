@@ -1,4 +1,7 @@
 Feature: Login Functionality
+  Background:
+    Given the credentails should be loaded successfully
+
   @C46
   Scenario Outline: Successful login with valid credentials
     Given the user is on the login page "<url>" for testcase C46
@@ -10,6 +13,7 @@ Feature: Login Functionality
 
     Examples:
     |url                                |username           |password               |homepage                               |
+    |https://automationpracticehub.com/ |sagesyntaxacademy  |BuildingExcellence@111 |https://automationpracticehub.com/home |
     |https://automationpracticehub.com/ |sagesyntaxacademy  |BuildingExcellence@111 |https://automationpracticehub.com/home |
 
 

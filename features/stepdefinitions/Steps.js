@@ -53,6 +53,11 @@ Then('the user should be redirected to the HomePage {string}', async function (d
 
 
 // rajeev start here 
+Given('the credentails should be loaded successfully', async function () {
+  console.log("background steps executed.");
+});
+
+
 Given('the user is on the login page {string} for testcase C46', async function (url) {
  await this.testContext.pageManager.getLoginPage().navigateToLoginPage(url);
 });

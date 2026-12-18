@@ -307,3 +307,214 @@
 2026-12-18 21:59:14 [INFO] Command : npx cucumber-js --tags "@C46" --parallel 1
 2026-12-18 21:59:14 [INFO] ======================================
 2026-12-18 21:59:14 [INFO] ===============In Test runner before ExecSync=======================
+2026-12-18 22:06:37 [INFO] logger...
+2026-12-18 22:06:37 [INFO] config...
+2026-12-18 22:06:37 [INFO] BrowserFixture...
+2026-12-18 22:06:37 [INFO] PageFixture...
+2026-12-18 22:06:37 [INFO] BrowserManager...
+2026-12-18 22:06:37 [INFO] TestRailManager...
+2026-12-18 22:06:39 [INFO] logger...
+2026-12-18 22:06:39 [INFO] config...
+2026-12-18 22:06:39 [INFO] BrowserFixture...
+2026-12-18 22:06:39 [INFO] PageFixture...
+2026-12-18 22:06:39 [INFO] BrowserManager...
+2026-12-18 22:06:39 [INFO] TestRailManager...
+2026-12-18 22:06:39 [INFO] =================================================
+2026-12-18 22:06:39 [INFO] Before Scenario Started
+2026-12-18 22:06:39 [INFO] Scenario : Successful login with valid credentials
+2026-12-18 22:06:39 [INFO] =================================================
+2026-12-18 22:06:39 [INFO] Execution Type : Local
+2026-12-18 22:06:39 [INFO] Read TestRail : true
+2026-12-18 22:06:39 [INFO] Update TestRail : true
+2026-12-18 22:06:39 [INFO] Update Lambda : false
+2026-12-18 22:06:39 [INFO] Loading TestRail Test Plan...
+2026-12-18 22:06:39 [INFO] TestRail credentials loaded.
+2026-12-18 22:06:39 [INFO] initializeTestCasesFromPlan is called
+2026-12-18 22:06:40 [ERROR] Error initializing TestRail Plan
+2026-12-18 22:06:40 [ERROR] APIException: TestRail API returned HTTP 401 (The maximum number of failed login attempts has been reached. Please try again in 10 minutes.)
+    at APIClient.sendRequest (D:\Syntax\Framework\Framework\com.gurock\testrail\APIClient.js:173:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async APIClient.sendGet (D:\Syntax\Framework\Framework\com.gurock\testrail\APIClient.js:47:16)
+    at async TestRailManager.initializeTestCasesFromPlan (D:\Syntax\Framework\Framework\com.gurock\qa.testrailManager\TestRailManager.js:130:26)
+    at async CustomWorld.<anonymous> (D:\Syntax\Framework\Framework\features\hooks\hooks.js:56:9)
+    at async wrapPromiseWithTimeout (D:\Syntax\Framework\Framework\node_modules\@cucumber\cucumber\lib\time.js:34:12)
+    at async Object.run (D:\Syntax\Framework\Framework\node_modules\@cucumber\cucumber\lib\user_code_runner.js:64:22)
+    at async Object.run (D:\Syntax\Framework\Framework\node_modules\@cucumber\cucumber\lib\runtime\step_runner.js:31:26)
+    at async TestCaseRunner.invokeStep (D:\Syntax\Framework\Framework\node_modules\@cucumber\cucumber\lib\runtime\test_case_runner.js:90:16)
+    at async TestCaseRunner.runHook (D:\Syntax\Framework\Framework\node_modules\@cucumber\cucumber\lib\runtime\test_case_runner.js:203:28)
+2026-12-18 22:06:40 [INFO] Test Case Id : 46
+2026-12-18 22:06:41 [WARN] Unable to read Project Name from TestRail.
+2026-12-18 22:06:41 [INFO] Browser : chromium
+2026-12-18 22:06:41 [INFO] Browser launched successfully.
+2026-12-18 22:06:41 [INFO] Tracing Started
+2026-12-18 22:06:41 [INFO] =================================================
+2026-12-18 22:06:41 [INFO] Before Scenario Completed
+2026-12-18 22:06:41 [INFO] =================================================
+2026-12-18 22:06:41 [INFO] =================================================
+2026-12-18 22:06:41 [INFO] After Scenario Started
+2026-12-18 22:06:41 [INFO] Scenario Name : Successful login with valid credentials
+2026-12-18 22:06:41 [INFO] =================================================
+2026-12-18 22:06:41 [INFO] Updating TestRail PASS
+2026-12-18 22:06:41 [WARN] Unknown Case ID 46
+2026-12-18 22:06:41 [INFO] TestRail updated successfully for Case ID 46 (PASS)
+2026-12-18 22:06:41 [INFO] Trace Saved
+2026-12-18 22:06:45 [INFO] Browser Closed
+2026-12-18 22:06:45 [INFO] =================================================
+2026-12-18 22:06:45 [INFO] After Scenario Completed
+2026-12-18 22:06:45 [INFO] =================================================
+2026-12-18 22:06:45 [INFO] =================================================
+2026-12-18 22:06:45 [INFO] Before Scenario Started
+2026-12-18 22:06:45 [INFO] Scenario : Successful login with valid credentials
+2026-12-18 22:06:45 [INFO] =================================================
+2026-12-18 22:06:45 [INFO] Execution Type : Local
+2026-12-18 22:06:45 [INFO] Read TestRail : true
+2026-12-18 22:06:45 [INFO] Update TestRail : true
+2026-12-18 22:06:45 [INFO] Update Lambda : false
+2026-12-18 22:06:45 [INFO] Loading TestRail Test Plan...
+2026-12-18 22:06:45 [INFO] initializeTestCasesFromPlan is called
+2026-12-18 22:06:45 [ERROR] Error initializing TestRail Plan
+2026-12-18 22:06:45 [ERROR] APIException: TestRail API returned HTTP 401 (The maximum number of failed login attempts has been reached. Please try again in 10 minutes.)
+    at APIClient.sendRequest (D:\Syntax\Framework\Framework\com.gurock\testrail\APIClient.js:173:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async APIClient.sendGet (D:\Syntax\Framework\Framework\com.gurock\testrail\APIClient.js:47:16)
+    at async TestRailManager.initializeTestCasesFromPlan (D:\Syntax\Framework\Framework\com.gurock\qa.testrailManager\TestRailManager.js:130:26)
+    at async CustomWorld.<anonymous> (D:\Syntax\Framework\Framework\features\hooks\hooks.js:56:9)
+    at async wrapPromiseWithTimeout (D:\Syntax\Framework\Framework\node_modules\@cucumber\cucumber\lib\time.js:34:12)
+    at async Object.run (D:\Syntax\Framework\Framework\node_modules\@cucumber\cucumber\lib\user_code_runner.js:64:22)
+    at async Object.run (D:\Syntax\Framework\Framework\node_modules\@cucumber\cucumber\lib\runtime\step_runner.js:31:26)
+    at async TestCaseRunner.invokeStep (D:\Syntax\Framework\Framework\node_modules\@cucumber\cucumber\lib\runtime\test_case_runner.js:90:16)
+    at async TestCaseRunner.runHook (D:\Syntax\Framework\Framework\node_modules\@cucumber\cucumber\lib\runtime\test_case_runner.js:203:28)
+2026-12-18 22:06:45 [INFO] Test Case Id : 46
+2026-12-18 22:06:46 [WARN] Unable to read Project Name from TestRail.
+2026-12-18 22:06:46 [INFO] Browser : chromium
+2026-12-18 22:06:47 [INFO] Browser launched successfully.
+2026-12-18 22:06:47 [INFO] Tracing Started
+2026-12-18 22:06:47 [INFO] =================================================
+2026-12-18 22:06:47 [INFO] Before Scenario Completed
+2026-12-18 22:06:47 [INFO] =================================================
+2026-12-18 22:06:47 [INFO] =================================================
+2026-12-18 22:06:47 [INFO] After Scenario Started
+2026-12-18 22:06:47 [INFO] Scenario Name : Successful login with valid credentials
+2026-12-18 22:06:47 [INFO] =================================================
+2026-12-18 22:06:47 [INFO] Updating TestRail PASS
+2026-12-18 22:06:47 [WARN] Unknown Case ID 46
+2026-12-18 22:06:47 [INFO] TestRail updated successfully for Case ID 46 (PASS)
+2026-12-18 22:06:47 [INFO] Trace Saved
+2026-12-18 22:06:48 [INFO] Browser Closed
+2026-12-18 22:06:48 [INFO] =================================================
+2026-12-18 22:06:48 [INFO] After Scenario Completed
+2026-12-18 22:06:48 [INFO] =================================================
+2026-12-18 22:07:46 [INFO] logger...
+2026-12-18 22:07:46 [INFO] config...
+2026-12-18 22:07:46 [INFO] BrowserFixture...
+2026-12-18 22:07:46 [INFO] PageFixture...
+2026-12-18 22:07:46 [INFO] BrowserManager...
+2026-12-18 22:07:46 [INFO] TestRailManager...
+2026-12-18 22:07:48 [INFO] logger...
+2026-12-18 22:07:48 [INFO] config...
+2026-12-18 22:07:48 [INFO] BrowserFixture...
+2026-12-18 22:07:48 [INFO] PageFixture...
+2026-12-18 22:07:48 [INFO] BrowserManager...
+2026-12-18 22:07:48 [INFO] TestRailManager...
+2026-12-18 22:07:48 [INFO] =================================================
+2026-12-18 22:07:48 [INFO] Before Scenario Started
+2026-12-18 22:07:48 [INFO] Scenario : Successful login with valid credentials
+2026-12-18 22:07:48 [INFO] =================================================
+2026-12-18 22:07:48 [INFO] Execution Type : Local
+2026-12-18 22:07:48 [INFO] Read TestRail : true
+2026-12-18 22:07:48 [INFO] Update TestRail : true
+2026-12-18 22:07:48 [INFO] Update Lambda : false
+2026-12-18 22:07:48 [INFO] Loading TestRail Test Plan...
+2026-12-18 22:07:48 [INFO] TestRail credentials loaded.
+2026-12-18 22:07:48 [INFO] initializeTestCasesFromPlan is called
+2026-12-18 22:07:49 [ERROR] Error initializing TestRail Plan
+2026-12-18 22:07:49 [ERROR] APIException: TestRail API returned HTTP 401 (The maximum number of failed login attempts has been reached. Please try again in 10 minutes.)
+    at APIClient.sendRequest (D:\Syntax\Framework\Framework\com.gurock\testrail\APIClient.js:173:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async APIClient.sendGet (D:\Syntax\Framework\Framework\com.gurock\testrail\APIClient.js:47:16)
+    at async TestRailManager.initializeTestCasesFromPlan (D:\Syntax\Framework\Framework\com.gurock\qa.testrailManager\TestRailManager.js:130:26)
+    at async CustomWorld.<anonymous> (D:\Syntax\Framework\Framework\features\hooks\hooks.js:56:9)
+    at async wrapPromiseWithTimeout (D:\Syntax\Framework\Framework\node_modules\@cucumber\cucumber\lib\time.js:34:12)
+    at async Object.run (D:\Syntax\Framework\Framework\node_modules\@cucumber\cucumber\lib\user_code_runner.js:64:22)
+    at async Object.run (D:\Syntax\Framework\Framework\node_modules\@cucumber\cucumber\lib\runtime\step_runner.js:31:26)
+    at async TestCaseRunner.invokeStep (D:\Syntax\Framework\Framework\node_modules\@cucumber\cucumber\lib\runtime\test_case_runner.js:90:16)
+    at async TestCaseRunner.runHook (D:\Syntax\Framework\Framework\node_modules\@cucumber\cucumber\lib\runtime\test_case_runner.js:203:28)
+2026-12-18 22:07:49 [INFO] Test Case Id : 46
+2026-12-18 22:07:49 [WARN] Unable to read Project Name from TestRail.
+2026-12-18 22:07:49 [INFO] Browser : chromium
+2026-12-18 22:07:50 [INFO] Browser launched successfully.
+2026-12-18 22:07:50 [INFO] Tracing Started
+2026-12-18 22:07:50 [INFO] =================================================
+2026-12-18 22:07:50 [INFO] Before Scenario Completed
+2026-12-18 22:07:50 [INFO] =================================================
+2026-12-18 22:07:51 [INFO] Fill -> #username : sagesyntaxacademy
+2026-12-18 22:07:54 [INFO] Fill -> #password : BuildingExcellence@111
+2026-12-18 22:07:55 [INFO] Click -> //button[text()='Sign In']
+2026-12-18 22:07:55 [INFO] =================================================
+2026-12-18 22:07:55 [INFO] After Scenario Started
+2026-12-18 22:07:55 [INFO] Scenario Name : Successful login with valid credentials
+2026-12-18 22:07:55 [INFO] =================================================
+2026-12-18 22:07:55 [INFO] Updating TestRail PASS
+2026-12-18 22:07:55 [WARN] Unknown Case ID 46
+2026-12-18 22:07:55 [INFO] TestRail updated successfully for Case ID 46 (PASS)
+2026-12-18 22:07:55 [INFO] Trace Saved
+2026-12-18 22:07:57 [INFO] Browser Closed
+2026-12-18 22:07:57 [INFO] =================================================
+2026-12-18 22:07:57 [INFO] After Scenario Completed
+2026-12-18 22:07:57 [INFO] =================================================
+2026-12-18 22:07:57 [INFO] =================================================
+2026-12-18 22:07:57 [INFO] Before Scenario Started
+2026-12-18 22:07:57 [INFO] Scenario : Successful login with valid credentials
+2026-12-18 22:07:57 [INFO] =================================================
+2026-12-18 22:07:57 [INFO] Execution Type : Local
+2026-12-18 22:07:57 [INFO] Read TestRail : true
+2026-12-18 22:07:57 [INFO] Update TestRail : true
+2026-12-18 22:07:57 [INFO] Update Lambda : false
+2026-12-18 22:07:57 [INFO] Loading TestRail Test Plan...
+2026-12-18 22:07:57 [INFO] initializeTestCasesFromPlan is called
+2026-12-18 22:07:58 [ERROR] Error initializing TestRail Plan
+2026-12-18 22:07:58 [ERROR] APIException: TestRail API returned HTTP 401 (The maximum number of failed login attempts has been reached. Please try again in 10 minutes.)
+    at APIClient.sendRequest (D:\Syntax\Framework\Framework\com.gurock\testrail\APIClient.js:173:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async APIClient.sendGet (D:\Syntax\Framework\Framework\com.gurock\testrail\APIClient.js:47:16)
+    at async TestRailManager.initializeTestCasesFromPlan (D:\Syntax\Framework\Framework\com.gurock\qa.testrailManager\TestRailManager.js:130:26)
+    at async CustomWorld.<anonymous> (D:\Syntax\Framework\Framework\features\hooks\hooks.js:56:9)
+    at async wrapPromiseWithTimeout (D:\Syntax\Framework\Framework\node_modules\@cucumber\cucumber\lib\time.js:34:12)
+    at async Object.run (D:\Syntax\Framework\Framework\node_modules\@cucumber\cucumber\lib\user_code_runner.js:64:22)
+    at async Object.run (D:\Syntax\Framework\Framework\node_modules\@cucumber\cucumber\lib\runtime\step_runner.js:31:26)
+    at async TestCaseRunner.invokeStep (D:\Syntax\Framework\Framework\node_modules\@cucumber\cucumber\lib\runtime\test_case_runner.js:90:16)
+    at async TestCaseRunner.runHook (D:\Syntax\Framework\Framework\node_modules\@cucumber\cucumber\lib\runtime\test_case_runner.js:203:28)
+2026-12-18 22:07:58 [INFO] Test Case Id : 46
+2026-12-18 22:07:58 [WARN] Unable to read Project Name from TestRail.
+2026-12-18 22:07:58 [INFO] Browser : chromium
+2026-12-18 22:07:59 [INFO] Browser launched successfully.
+2026-12-18 22:07:59 [INFO] Tracing Started
+2026-12-18 22:07:59 [INFO] =================================================
+2026-12-18 22:07:59 [INFO] Before Scenario Completed
+2026-12-18 22:07:59 [INFO] =================================================
+2026-12-18 22:08:01 [INFO] Fill -> #username : sagesyntaxacademy
+2026-12-18 22:08:04 [INFO] Fill -> #password : BuildingExcellence@111
+2026-12-18 22:08:04 [INFO] Click -> //button[text()='Sign In']
+2026-12-18 22:08:04 [INFO] =================================================
+2026-12-18 22:08:04 [INFO] After Scenario Started
+2026-12-18 22:08:04 [INFO] Scenario Name : Successful login with valid credentials
+2026-12-18 22:08:04 [INFO] =================================================
+2026-12-18 22:08:04 [INFO] Updating TestRail PASS
+2026-12-18 22:08:04 [WARN] Unknown Case ID 46
+2026-12-18 22:08:04 [INFO] TestRail updated successfully for Case ID 46 (PASS)
+2026-12-18 22:08:05 [INFO] Trace Saved
+2026-12-18 22:08:08 [INFO] Browser Closed
+2026-12-18 22:08:08 [INFO] =================================================
+2026-12-18 22:08:08 [INFO] After Scenario Completed
+2026-12-18 22:08:08 [INFO] =================================================
+2026-12-18 22:07:38 [INFO] ======================================
+2026-12-18 22:07:38 [INFO]  Playwright Enterprise Test Runner
+2026-12-18 22:07:38 [INFO] ======================================
+2026-12-18 22:07:38 [INFO] Environment : qa
+2026-12-18 22:07:38 [INFO] Browser    : chromium
+2026-12-18 22:07:38 [INFO] Parallel   : 1
+2026-12-18 22:07:38 [INFO] Tag        : @C46
+2026-12-18 22:07:38 [INFO] --------------------------------------
+2026-12-18 22:07:38 [INFO] Command : npx cucumber-js --tags "@C46" --parallel 1
+2026-12-18 22:07:38 [INFO] ======================================
+2026-12-18 22:07:38 [INFO] ===============In Test runner before ExecSync=======================

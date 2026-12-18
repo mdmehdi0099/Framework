@@ -6,7 +6,7 @@
         "description": "",
         "id": "login-functionality;successful-login-with-valid-credentials",
         "keyword": "Scenario Outline",
-        "line": 13,
+        "line": 16,
         "name": "Successful login with valid credentials",
         "steps": [
           {
@@ -14,85 +14,98 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 3346334799
+              "duration": 1996304799
             }
           },
           {
             "arguments": [],
             "keyword": "Given ",
-            "line": 4,
-            "name": "the user is on the login page \"https://automationpracticehub.com/\" for testcase C46",
+            "line": 3,
+            "name": "the credentails should be loaded successfully",
             "match": {
               "location": "features\\stepdefinitions\\Steps.js:56"
             },
             "result": {
               "status": "passed",
-              "duration": 2792791900
+              "duration": 11280800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "the user is on the login page \"https://automationpracticehub.com/\" for testcase C46",
+            "match": {
+              "location": "features\\stepdefinitions\\Steps.js:61"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 980334799
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
-            "line": 5,
+            "line": 8,
             "name": "the user enters a valid username \"sagesyntaxacademy\" for testcase C46",
             "match": {
-              "location": "features\\stepdefinitions\\Steps.js:60"
+              "location": "features\\stepdefinitions\\Steps.js:65"
             },
             "result": {
               "status": "passed",
-              "duration": 3106958000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 6,
-            "name": "the user enters a valid password \"BuildingExcellence@111\" for testcase C46",
-            "match": {
-              "location": "features\\stepdefinitions\\Steps.js:64"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 170928299
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 7,
-            "name": "the user clicks on the Login button for testcase C46",
-            "match": {
-              "location": "features\\stepdefinitions\\Steps.js:68"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 204499100
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 8,
-            "name": "the user should be successfully logged into the application for testcase C46",
-            "match": {
-              "location": "features\\stepdefinitions\\Steps.js:72"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 4730800
+              "duration": 3098778199
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
             "line": 9,
-            "name": "the application should navigate to the home page \"https://automationpracticehub.com/home\" for testcase C46",
+            "name": "the user enters a valid password \"BuildingExcellence@111\" for testcase C46",
             "match": {
-              "location": "features\\stepdefinitions\\Steps.js:76"
+              "location": "features\\stepdefinitions\\Steps.js:69"
             },
             "result": {
               "status": "passed",
-              "duration": 7177499
+              "duration": 168392799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "the user clicks on the Login button for testcase C46",
+            "match": {
+              "location": "features\\stepdefinitions\\Steps.js:73"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 202391899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "the user should be successfully logged into the application for testcase C46",
+            "match": {
+              "location": "features\\stepdefinitions\\Steps.js:77"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4271199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "the application should navigate to the home page \"https://automationpracticehub.com/home\" for testcase C46",
+            "match": {
+              "location": "features\\stepdefinitions\\Steps.js:81"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8890499
             }
           },
           {
@@ -100,14 +113,137 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 4023642599
+              "duration": 2490807399
             }
           }
         ],
         "tags": [
           {
             "name": "@C46",
-            "line": 2
+            "line": 5
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;successful-login-with-valid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 17,
+        "name": "Successful login with valid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1759606700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 3,
+            "name": "the credentails should be loaded successfully",
+            "match": {
+              "location": "features\\stepdefinitions\\Steps.js:56"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 270799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "the user is on the login page \"https://automationpracticehub.com/\" for testcase C46",
+            "match": {
+              "location": "features\\stepdefinitions\\Steps.js:61"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1819566200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "the user enters a valid username \"sagesyntaxacademy\" for testcase C46",
+            "match": {
+              "location": "features\\stepdefinitions\\Steps.js:65"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3160954999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "the user enters a valid password \"BuildingExcellence@111\" for testcase C46",
+            "match": {
+              "location": "features\\stepdefinitions\\Steps.js:69"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 172183999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "the user clicks on the Login button for testcase C46",
+            "match": {
+              "location": "features\\stepdefinitions\\Steps.js:73"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 202556200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "the user should be successfully logged into the application for testcase C46",
+            "match": {
+              "location": "features\\stepdefinitions\\Steps.js:77"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 722999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "the application should navigate to the home page \"https://automationpracticehub.com/home\" for testcase C46",
+            "match": {
+              "location": "features\\stepdefinitions\\Steps.js:81"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 858599
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 3673884300
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@C46",
+            "line": 5
           }
         ],
         "type": "scenario"
