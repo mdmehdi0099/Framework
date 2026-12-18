@@ -1,5 +1,6 @@
 const { Given, When, Then } = require("@cucumber/cucumber");
 const { expect } = require("@playwright/test");
+const { password } = require("../../locators/LoginLocator");
 
 /**
  * ============================================================
@@ -48,6 +49,32 @@ Then('the user should be redirected to the HomePage {string}', async function (d
   // Write code here that turns the phrase above into concrete actions
   await this.testContext.pageManager.getDashboardPage().capturePopupMessage();
   console.log(await this.testContext.pageManager.getDashboardPage().capturePageTitle());
+});
+
+
+// rajeev start here 
+Given('the user is on the login page {string} for testcase C46', async function (url) {
+ await this.testContext.pageManager.getLoginPage().navigateToLoginPage(url);
+});
+
+When('the user enters a valid username {string} for testcase C46', async function (username) {
+  await this.testContext.pageManager.getLoginPage().enterUsername(username);
+});
+
+When('the user enters a valid password {string} for testcase C46', async function (password) {
+  await this.testContext.pageManager.getLoginPage().enterPassword(password);
+});
+
+When('the user clicks on the Login button for testcase C46', async function () {
+  await this.testContext.pageManager.getLoginPage().clickOnLogin();
+});
+
+Then('the user should be successfully logged into the application for testcase C46', async function () {
+  
+});
+
+Then('the application should navigate to the home page {string} for testcase C46', async function (string) {
+  
 });
 
 

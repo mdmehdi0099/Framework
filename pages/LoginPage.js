@@ -33,5 +33,13 @@ class LoginPage extends BasePage {
     async clickOnLogin() {
         await this.click(LoginLocator.loginButton);
     }
+
+
+    async enterUsername(username) {
+        await this.fill(LoginLocator.username, username);
+    }
+    async enterPassword(password) {
+        await this.fill(LoginLocator.password, password);
+    }
 }
 module.exports = LoginPage;
