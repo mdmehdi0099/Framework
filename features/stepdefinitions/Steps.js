@@ -1,6 +1,7 @@
 const { Given, When, Then } = require("@cucumber/cucumber");
 const { expect } = require("@playwright/test");
 const { password } = require("../../locators/LoginLocator");
+const logger = require("../../utils/Logger");
 
 /**
  * ============================================================
@@ -59,6 +60,11 @@ Given('the credentails should be loaded successfully', async function () {
 
 
 Given('the user is on the login page {string} for testcase C46', async function (url) {
+  this.testContext.sharedContext.set("url",url);
+  const fetchedURL=this.testContext.sharedContext.get("url");
+  console.log("fetchedURL:"+fetchedURL);
+  logger.info("******************************************************************");
+  logger.info("fetchedURL:"+fetchedURL);
  await this.testContext.pageManager.getLoginPage().navigateToLoginPage(url);
 });
 

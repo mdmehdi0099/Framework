@@ -14,7 +14,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 1996304799
+              "duration": 1653082200
             }
           },
           {
@@ -23,11 +23,11 @@
             "line": 3,
             "name": "the credentails should be loaded successfully",
             "match": {
-              "location": "features\\stepdefinitions\\Steps.js:56"
+              "location": "features\\stepdefinitions\\Steps.js:57"
             },
             "result": {
               "status": "passed",
-              "duration": 11280800
+              "duration": 10730299
             }
           },
           {
@@ -36,11 +36,11 @@
             "line": 7,
             "name": "the user is on the login page \"https://automationpracticehub.com/\" for testcase C46",
             "match": {
-              "location": "features\\stepdefinitions\\Steps.js:61"
+              "location": "features\\stepdefinitions\\Steps.js:62"
             },
             "result": {
               "status": "passed",
-              "duration": 980334799
+              "duration": 875655400
             }
           },
           {
@@ -49,11 +49,11 @@
             "line": 8,
             "name": "the user enters a valid username \"sagesyntaxacademy\" for testcase C46",
             "match": {
-              "location": "features\\stepdefinitions\\Steps.js:65"
+              "location": "features\\stepdefinitions\\Steps.js:71"
             },
             "result": {
               "status": "passed",
-              "duration": 3098778199
+              "duration": 3085497599
             }
           },
           {
@@ -62,11 +62,11 @@
             "line": 9,
             "name": "the user enters a valid password \"BuildingExcellence@111\" for testcase C46",
             "match": {
-              "location": "features\\stepdefinitions\\Steps.js:69"
+              "location": "features\\stepdefinitions\\Steps.js:75"
             },
             "result": {
               "status": "passed",
-              "duration": 168392799
+              "duration": 157756000
             }
           },
           {
@@ -75,11 +75,11 @@
             "line": 10,
             "name": "the user clicks on the Login button for testcase C46",
             "match": {
-              "location": "features\\stepdefinitions\\Steps.js:73"
+              "location": "features\\stepdefinitions\\Steps.js:79"
             },
             "result": {
               "status": "passed",
-              "duration": 202391899
+              "duration": 159347299
             }
           },
           {
@@ -88,11 +88,11 @@
             "line": 11,
             "name": "the user should be successfully logged into the application for testcase C46",
             "match": {
-              "location": "features\\stepdefinitions\\Steps.js:77"
+              "location": "features\\stepdefinitions\\Steps.js:83"
             },
             "result": {
               "status": "passed",
-              "duration": 4271199
+              "duration": 3329099
             }
           },
           {
@@ -101,11 +101,11 @@
             "line": 12,
             "name": "the application should navigate to the home page \"https://automationpracticehub.com/home\" for testcase C46",
             "match": {
-              "location": "features\\stepdefinitions\\Steps.js:81"
+              "location": "features\\stepdefinitions\\Steps.js:87"
             },
             "result": {
               "status": "passed",
-              "duration": 8890499
+              "duration": 6112999
             }
           },
           {
@@ -113,7 +113,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 2490807399
+              "duration": 1391226399
             }
           }
         ],
@@ -137,7 +137,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 1759606700
+              "duration": 1617420599
             }
           },
           {
@@ -146,11 +146,11 @@
             "line": 3,
             "name": "the credentails should be loaded successfully",
             "match": {
-              "location": "features\\stepdefinitions\\Steps.js:56"
+              "location": "features\\stepdefinitions\\Steps.js:57"
             },
             "result": {
               "status": "passed",
-              "duration": 270799
+              "duration": 151399
             }
           },
           {
@@ -159,11 +159,11 @@
             "line": 7,
             "name": "the user is on the login page \"https://automationpracticehub.com/\" for testcase C46",
             "match": {
-              "location": "features\\stepdefinitions\\Steps.js:61"
+              "location": "features\\stepdefinitions\\Steps.js:62"
             },
             "result": {
               "status": "passed",
-              "duration": 1819566200
+              "duration": 771952499
             }
           },
           {
@@ -172,11 +172,11 @@
             "line": 8,
             "name": "the user enters a valid username \"sagesyntaxacademy\" for testcase C46",
             "match": {
-              "location": "features\\stepdefinitions\\Steps.js:65"
+              "location": "features\\stepdefinitions\\Steps.js:71"
             },
             "result": {
               "status": "passed",
-              "duration": 3160954999
+              "duration": 3023138299
             }
           },
           {
@@ -185,11 +185,11 @@
             "line": 9,
             "name": "the user enters a valid password \"BuildingExcellence@111\" for testcase C46",
             "match": {
-              "location": "features\\stepdefinitions\\Steps.js:69"
+              "location": "features\\stepdefinitions\\Steps.js:75"
             },
             "result": {
               "status": "passed",
-              "duration": 172183999
+              "duration": 131335900
             }
           },
           {
@@ -198,11 +198,11 @@
             "line": 10,
             "name": "the user clicks on the Login button for testcase C46",
             "match": {
-              "location": "features\\stepdefinitions\\Steps.js:73"
+              "location": "features\\stepdefinitions\\Steps.js:79"
             },
             "result": {
               "status": "passed",
-              "duration": 202556200
+              "duration": 186690000
             }
           },
           {
@@ -211,11 +211,11 @@
             "line": 11,
             "name": "the user should be successfully logged into the application for testcase C46",
             "match": {
-              "location": "features\\stepdefinitions\\Steps.js:77"
+              "location": "features\\stepdefinitions\\Steps.js:83"
             },
             "result": {
               "status": "passed",
-              "duration": 722999
+              "duration": 125300
             }
           },
           {
@@ -224,11 +224,11 @@
             "line": 12,
             "name": "the application should navigate to the home page \"https://automationpracticehub.com/home\" for testcase C46",
             "match": {
-              "location": "features\\stepdefinitions\\Steps.js:81"
+              "location": "features\\stepdefinitions\\Steps.js:87"
             },
             "result": {
               "status": "passed",
-              "duration": 858599
+              "duration": 236300
             }
           },
           {
@@ -236,7 +236,7 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 3673884300
+              "duration": 1470692799
             }
           }
         ],
